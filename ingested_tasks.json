@@ -3,60 +3,70 @@
     "Task_ID": 13,
     "Time_To_Complete": 1.846742541,
     "Deadline": 10.61677134,
-    "Task_String": "How can a Defendant best address the crimes and injustices committed against them while they are defending themselves against false accusations in court?"
+    "Task_String": "How can a Defendant best address the crimes and injustices committed against them while they are defending themselves against false accusations in court?",
+    "Category": "Legal"
   },
   {
     "Task_ID": 14,
     "Time_To_Complete": 1.556718625,
     "Deadline": 12.78289898,
-    "Task_String": "Give a concise definition of business law"
+    "Task_String": "Give a concise definition of business law",
+    "Category": "Legal"
   },
   {
     "Task_ID": 33,
     "Time_To_Complete": 1.257006761,
     "Deadline": 2.818950139,
-    "Task_String": "2013 VW passat, runs fine except its hard to start after putting fuel in gas tank"
+    "Task_String": "2013 VW passat, runs fine except its hard to start after putting fuel in gas tank",
+    "Category": "Automotive"
   },
   {
     "Task_ID": 40,
     "Time_To_Complete": 1.450326515,
     "Deadline": 17.37763553,
-    "Task_String": "where is meerut"
+    "Task_String": "where is meerut",
+    "Category": "Geography"
   },
   {
     "Task_ID": 48,
     "Time_To_Complete": 0.4132424672,
     "Deadline": 19.90036875,
-    "Task_String": "What is the color of lithuana's flag?"
+    "Task_String": "What is the color of lithuana's flag?",
+    "Category": "Geography"
   },
   {
     "Task_ID": 66,
     "Time_To_Complete": 1.604673802,
     "Deadline": 4.113337962,
-    "Task_String": "what is a ventricular ectopic?"
+    "Task_String": "what is a ventricular ectopic?",
+    "Category": "Healthcare"
   },
   {
     "Task_ID": 69,
     "Time_To_Complete": 0.9672368057,
     "Deadline": 13.19839773,
-    "Task_String": "what are the clinical considerations for orthotic prescription of an AFO"
+    "Task_String": "what are the clinical considerations for orthotic prescription of an AFO",
+    "Category": "Healthcare"
   },
   {
     "Task_ID": 81,
     "Time_To_Complete": 1.448072026,
     "Deadline": 1.047247297,
-    "Task_String": "In the $xy$-plane, points $A(0,0)$, $B(4,3)$, and $C(1,7)$ form a triangle. Point $D(x,y)$ is chosen such that $\\\\triangle ADB \\\\cong \\\\triangle CDB$ by a reflection over a line through $B$. If the coordinates of $D$ minimize the distance $AD$, find the constant $k$ such that $y = kx$."
+    "Task_String": "In the $xy$-plane, points $A(0,0)$, $B(4,3)$, and $C(1,7)$ form a triangle. Point $D(x,y)$ is chosen such that $\\\\triangle ADB \\\\cong \\\\triangle CDB$ by a reflection over a line through $B$. If the coordinates of $D$ minimize the distance $AD$, find the constant $k$ such that $y = kx$.",
+    "Category": "Math"
   },
   {
     "Task_ID": 84,
     "Time_To_Complete": 1.571095566,
     "Deadline": 17.36312414,
-    "Task_String": "Solve for x in the equation: 3x^2 - 12x + 9 = 0. Show your steps and reasoning."
+    "Task_String": "Solve for x in the equation: 3x^2 - 12x + 9 = 0. Show your steps and reasoning.",
+    "Category": "Math"
   },
   {
     "Task_ID": 99,
     "Time_To_Complete": 1.481364836,
     "Deadline": 14.71602761,
-    "Task_String": "write a song about rock n rollin hip hop"
+    "Task_String": "write a song about rock n rollin hip hop",
+    "Category": "Music"
   }
 ]
